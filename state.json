@@ -1,6 +1,6 @@
 {
   "last_snapshot": {
-    "ts": "2026-12-08T06:07:53.507534+00:00",
+    "ts": "2026-12-08T18:22:45.817658+00:00",
     "crazygames": {
       "ok": true,
       "submissions": [
@@ -20,11 +20,22 @@
           "name": "Vaultborne",
           "slug": "vaultborne",
           "gameStatus": "SUBMISSION",
-          "status": "NEW_SUBMISSION",
+          "status": "REJECTED",
           "isFullLaunch": false,
           "hasActiveFeedback": false,
           "buildStatus": "SUBMITTED",
           "gameId": 201708
+        },
+        {
+          "id": "c750e6ad-80f2-49b3-b71f-5e4fa95a37f4",
+          "name": "Geode Smash Tycoon",
+          "slug": "geode-smash-tycoon",
+          "gameStatus": "SUBMISSION",
+          "status": "NEW_SUBMISSION",
+          "isFullLaunch": false,
+          "hasActiveFeedback": false,
+          "buildStatus": "SUBMITTED",
+          "gameId": 203288
         }
       ],
       "live_games_count": 1,
@@ -90,15 +101,15 @@
         {
           "id": "cmxbvl51z340eil0hwvqni699",
           "title": "Hex Bastion",
-          "publishState": "SANDBOX",
-          "awaitingScreening": true,
+          "publishState": "QUALIFICATION",
+          "awaitingScreening": false,
           "inCatalog": false,
           "catalogAvailable": false,
           "discoveryStatus": "VISIBLE",
           "playUrl": "https://playgama.ai/play/z2noz4bqm2huus",
-          "plays": 1,
-          "launches": 1,
-          "avgPlayTimeSec": 59,
+          "plays": 7,
+          "launches": 12,
+          "avgPlayTimeSec": 131,
           "earnedUsd": 0.0,
           "likes": 0,
           "dislikes": 0,
@@ -118,8 +129,8 @@
         {
           "id": "cmxc4cuzt3kbvil0ho06cy3ln",
           "title": "Vaultborne: Idle Loot RPG",
-          "publishState": "SANDBOX",
-          "awaitingScreening": true,
+          "publishState": "QUALIFICATION",
+          "awaitingScreening": false,
           "inCatalog": false,
           "catalogAvailable": false,
           "discoveryStatus": "VISIBLE",
@@ -142,14 +153,52 @@
             "ads_met": false
           },
           "publications_count": 1
+        },
+        {
+          "id": "cmxesafek02q4jk0hxc4tfyy4",
+          "title": "Geode Smash Tycoon",
+          "publishState": "SANDBOX",
+          "awaitingScreening": true,
+          "inCatalog": false,
+          "catalogAvailable": false,
+          "discoveryStatus": "VISIBLE",
+          "playUrl": "https://playgama.ai/play/bzqthqzcxe64zr",
+          "plays": 0,
+          "launches": 0,
+          "avgPlayTimeSec": 0,
+          "earnedUsd": 0.0,
+          "likes": 0,
+          "dislikes": 0,
+          "targets": {
+            "plays": null,
+            "plays_goal": 100,
+            "plays_met": false,
+            "avg_sec": null,
+            "avg_goal": 390,
+            "avg_met": false,
+            "ads": null,
+            "ads_goal": 0.5,
+            "ads_met": false
+          },
+          "publications_count": 1
         }
       ],
-      "total_plays": 1,
+      "total_plays": 7,
       "revenue_usd": 0.0
     },
     "itchio": {
       "ok": true,
       "games": [
+        {
+          "id": 5552407,
+          "title": "Geode Smash Tycoon",
+          "url": "https://janik4321sdfa.itch.io/geode-smash-tycoon",
+          "published": true,
+          "views": 27,
+          "downloads": 0,
+          "purchases": 0,
+          "revenue_usd": 0.0
+        },
         {
           "id": 5534063,
           "title": "Hex Bastion",
@@ -165,13 +214,13 @@
           "title": "Vaultborne: Idle Loot RPG",
           "url": "https://janik4321sdfa.itch.io/vaultborne",
           "published": true,
-          "views": 2,
+          "views": 3,
           "downloads": 0,
           "purchases": 0,
           "revenue_usd": 0.0
         }
       ],
-      "total_views": 7,
+      "total_views": 35,
       "total_downloads": 0,
       "revenue_usd": 0.0
     },
@@ -191,6 +240,13 @@
           "submitted_at": "2026-12-06",
           "email": "2.0zektor@gmail.com",
           "live_on_poki": false
+        },
+        {
+          "name": "Geode Smash Tycoon",
+          "slug": "geode-smash-tycoon",
+          "submitted_at": "2026-12-08",
+          "email": "2.0zektor@gmail.com",
+          "live_on_poki": false
         }
       ]
     },
@@ -206,6 +262,6 @@
       ]
     }
   },
-  "last_run": "2026-12-08T06:07:53.507534+00:00",
+  "last_run": "2026-12-08T18:22:45.817658+00:00",
   "dashboard_message_id": "1579157084400918569"
 }
