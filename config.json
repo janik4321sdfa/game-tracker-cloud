@@ -4,7 +4,8 @@
   "dashboard_username": "Game & Revenue Tracker",
   "playgama_app_ids": [
     "cmxbvl51z340eil0hwvqni699",
-    "cmxc4cuzt3kbvil0ho06cy3ln"
+    "cmxc4cuzt3kbvil0ho06cy3ln",
+    "cmxesafek02q4jk0hxc4tfyy4"
   ],
   "poki_games": [
     {
@@ -17,6 +18,12 @@
       "name": "Vaultborne",
       "slug": "vaultborne",
       "submitted_at": "2026-12-06",
+      "email": "2.0zektor@gmail.com"
+    },
+    {
+      "name": "Geode Smash Tycoon",
+      "slug": "geode-smash-tycoon",
+      "submitted_at": "2026-12-08",
       "email": "2.0zektor@gmail.com"
     }
   ],
