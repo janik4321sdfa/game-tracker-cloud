@@ -1,0 +1,25 @@
+{
+  "webhook_key": "goldnews_general",
+  "custom_webhook_url": "",
+  "dashboard_username": "Game & Revenue Tracker",
+  "playgama_app_ids": [
+    "cmxbvl51z340eil0hwvqni699",
+    "cmxc4cuzt3kbvil0ho06cy3ln"
+  ],
+  "poki_games": [
+    {
+      "name": "Hex Bastion",
+      "slug": "hex-bastion",
+      "submitted_at": "2026-12-06",
+      "email": "2.0zektor@gmail.com"
+    },
+    {
+      "name": "Vaultborne",
+      "slug": "vaultborne",
+      "submitted_at": "2026-12-06",
+      "email": "2.0zektor@gmail.com"
+    }
+  ],
+  "poll_interval_sec": 900,
+  "ping_on_change": true
+}

@@ -1,0 +1,41 @@
+name: Game Tracker
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tracker
+  cancel-in-progress: false
+
+jobs:
+  track:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Decrypt secrets
+        env:
+          KEY: ${{ secrets.TRACKER_KEY }}
+        run: openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass env:KEY -in secrets.enc -out .secrets.json
+      - name: Run tracker once
+        run: python tracker.py --once
+      - name: Encrypt and save
+        if: always()
+        env:
+          KEY: ${{ secrets.TRACKER_KEY }}
+        run: |
+          if [ -s .secrets.json ]; then openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt -pass env:KEY -in .secrets.json -out secrets.enc; fi
+          rm -f .secrets.json
+          git config user.name "tracker-bot"
+          git config user.email "tracker-bot@users.noreply.github.com"
+          git add secrets.enc state.json
+          git commit -m "tracker $(date -u +%FT%TZ)" || echo "no changes"
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done

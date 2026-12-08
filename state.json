@@ -1,0 +1,211 @@
+{
+  "last_snapshot": {
+    "ts": "2026-12-08T06:00:01.429353+00:00",
+    "crazygames": {
+      "ok": true,
+      "submissions": [
+        {
+          "id": "6a29f625-70c2-437d-8ef8-4e8d6a70cb2d",
+          "name": "Hex Bastion",
+          "slug": "hex-bastion-ycm",
+          "gameStatus": "BASIC_LAUNCH",
+          "status": "BASIC_LAUNCH",
+          "isFullLaunch": false,
+          "hasActiveFeedback": false,
+          "buildStatus": "ACTIVE",
+          "gameId": 199593
+        },
+        {
+          "id": "b9ed563c-b4ea-4e18-946d-050ad8d64aec",
+          "name": "Vaultborne",
+          "slug": "vaultborne",
+          "gameStatus": "SUBMISSION",
+          "status": "NEW_SUBMISSION",
+          "isFullLaunch": false,
+          "hasActiveFeedback": false,
+          "buildStatus": "SUBMITTED",
+          "gameId": 201708
+        }
+      ],
+      "live_games_count": 1,
+      "total_plays": 0,
+      "revenue_usd": 0.0,
+      "raw_stats_sample": [
+        {
+          "id": 199593,
+          "slug": "hex-bastion-ycm",
+          "name": [
+            {
+              "locale": "en_US",
+              "text": "Hex Bastion",
+              "__typename": "TranslatedEntry"
+            }
+          ],
+          "status": "BASIC_LAUNCH",
+          "coverUrl": "https://imgs.crazygames.com/hex-bastion-ycm_16x9/20261207153047/hex-bastion-ycm_16x9-cover.png?quality=70&metadata=none",
+          "crazygamesUrl": null,
+          "devStats": {
+            "from": "2000-01-01",
+            "until": "2026-12-07",
+            "revenueShare": {
+              "total": 0,
+              "iap": 0,
+              "__typename": "GameRevenue"
+            },
+            "analytics": {
+              "pageviews": 4,
+              "users": 4,
+              "avgTimeOnPage": 305.5,
+              "rating": 10,
+              "totalVotes": 1,
+              "retentionD1": 0,
+              "retentionD7": 0,
+              "returningPlayers": 0,
+              "avgConversion": 0.5,
+              "avgLoadingTime": 1.00525,
+              "ctr": 0.0083,
+              "playsCrashRate": 0,
+              "loadsCrashRate": 0,
+              "crashPlayUsers": 0,
+              "crashLoadUsers": 0,
+              "__typename": "DeveloperAnalytics"
+            },
+            "__typename": "GameDevStats"
+          },
+          "__typename": "Game"
+        }
+      ],
+      "raw_rev_sample": [
+        {
+          "slug": "hex-bastion-ycm",
+          "id": 199593,
+          "revenueBalance": null,
+          "__typename": "Game"
+        }
+      ]
+    },
+    "playgama": {
+      "ok": true,
+      "games": [
+        {
+          "id": "cmxbvl51z340eil0hwvqni699",
+          "title": "Hex Bastion",
+          "publishState": "SANDBOX",
+          "awaitingScreening": true,
+          "inCatalog": false,
+          "catalogAvailable": false,
+          "discoveryStatus": "VISIBLE",
+          "playUrl": "https://playgama.ai/play/z2noz4bqm2huus",
+          "plays": 1,
+          "launches": 1,
+          "avgPlayTimeSec": 59,
+          "earnedUsd": 0.0,
+          "likes": 0,
+          "dislikes": 0,
+          "targets": {
+            "plays": 1,
+            "plays_goal": 100,
+            "plays_met": false,
+            "avg_sec": 59,
+            "avg_goal": 630,
+            "avg_met": false,
+            "ads": 0,
+            "ads_goal": 0.5,
+            "ads_met": false
+          },
+          "publications_count": 1
+        },
+        {
+          "id": "cmxc4cuzt3kbvil0ho06cy3ln",
+          "title": "Vaultborne: Idle Loot RPG",
+          "publishState": "SANDBOX",
+          "awaitingScreening": true,
+          "inCatalog": false,
+          "catalogAvailable": false,
+          "discoveryStatus": "VISIBLE",
+          "playUrl": "https://playgama.ai/play/jhi5hebjwxnzyg",
+          "plays": 0,
+          "launches": 0,
+          "avgPlayTimeSec": 0,
+          "earnedUsd": 0.0,
+          "likes": 0,
+          "dislikes": 0,
+          "targets": {
+            "plays": null,
+            "plays_goal": 100,
+            "plays_met": false,
+            "avg_sec": null,
+            "avg_goal": 390,
+            "avg_met": false,
+            "ads": null,
+            "ads_goal": 0.5,
+            "ads_met": false
+          },
+          "publications_count": 1
+        }
+      ],
+      "total_plays": 1,
+      "revenue_usd": 0.0
+    },
+    "itchio": {
+      "ok": true,
+      "games": [
+        {
+          "id": 5534063,
+          "title": "Hex Bastion",
+          "url": "https://janik4321sdfa.itch.io/hex-bastion",
+          "published": true,
+          "views": 5,
+          "downloads": 0,
+          "purchases": 0,
+          "revenue_usd": 0.0
+        },
+        {
+          "id": 5536050,
+          "title": "Vaultborne: Idle Loot RPG",
+          "url": "https://janik4321sdfa.itch.io/vaultborne",
+          "published": true,
+          "views": 2,
+          "downloads": 0,
+          "purchases": 0,
+          "revenue_usd": 0.0
+        }
+      ],
+      "total_views": 7,
+      "total_downloads": 0,
+      "revenue_usd": 0.0
+    },
+    "poki": {
+      "ok": true,
+      "games": [
+        {
+          "name": "Hex Bastion",
+          "slug": "hex-bastion",
+          "submitted_at": "2026-12-06",
+          "email": "2.0zektor@gmail.com",
+          "live_on_poki": false
+        },
+        {
+          "name": "Vaultborne",
+          "slug": "vaultborne",
+          "submitted_at": "2026-12-06",
+          "email": "2.0zektor@gmail.com",
+          "live_on_poki": false
+        }
+      ]
+    },
+    "quotecraft": {
+      "ok": true,
+      "replies_count": 1,
+      "bounces": 0,
+      "replies": [
+        {
+          "from": "That's Trashy <info@thats-trashy.com>",
+          "subject": "Re: Interactive junk removal quote calculator for That's Trashy"
+        }
+      ]
+    }
+  },
+  "last_run": "2026-12-08T06:00:01.429353+00:00",
+  "dashboard_message_id": "1579157084400918569"
+}
