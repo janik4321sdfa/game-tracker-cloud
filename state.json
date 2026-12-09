@@ -1,6 +1,6 @@
 {
   "last_snapshot": {
-    "ts": "2026-12-09T03:52:29.750811+00:00",
+    "ts": "2026-12-09T17:38:24.479854+00:00",
     "crazygames": {
       "ok": true,
       "submissions": [
@@ -30,15 +30,15 @@
           "id": "c750e6ad-80f2-49b3-b71f-5e4fa95a37f4",
           "name": "Geode Smash Tycoon",
           "slug": "geode-smash-tycoon",
-          "gameStatus": "SUBMISSION",
-          "status": "NEW_SUBMISSION",
+          "gameStatus": "BASIC_LAUNCH",
+          "status": "BASIC_LAUNCH",
           "isFullLaunch": false,
           "hasActiveFeedback": false,
-          "buildStatus": "SUBMITTED",
+          "buildStatus": "ACTIVE",
           "gameId": 203288
         }
       ],
-      "live_games_count": 1,
+      "live_games_count": 2,
       "total_plays": 0,
       "revenue_usd": 0.0,
       "raw_stats_sample": [
@@ -64,17 +64,60 @@
               "__typename": "GameRevenue"
             },
             "analytics": {
-              "pageviews": 4,
-              "users": 4,
-              "avgTimeOnPage": 305.5,
+              "pageviews": 13,
+              "users": 13,
+              "avgTimeOnPage": 374.2308,
               "rating": 10,
               "totalVotes": 3,
               "retentionD1": 0,
               "retentionD7": 0,
               "returningPlayers": 0,
               "avgConversion": 0.5,
-              "avgLoadingTime": 1.00525,
-              "ctr": 0.0083,
+              "avgLoadingTime": 1.1935,
+              "ctr": 0.0064,
+              "playsCrashRate": 0,
+              "loadsCrashRate": 0,
+              "crashPlayUsers": 0,
+              "crashLoadUsers": 0,
+              "__typename": "DeveloperAnalytics"
+            },
+            "__typename": "GameDevStats"
+          },
+          "__typename": "Game"
+        },
+        {
+          "id": 203288,
+          "slug": "geode-smash-tycoon",
+          "name": [
+            {
+              "locale": "en_US",
+              "text": "Geode Smash Tycoon",
+              "__typename": "TranslatedEntry"
+            }
+          ],
+          "status": "BASIC_LAUNCH",
+          "coverUrl": "https://imgs.crazygames.com/geode-smash-tycoon_16x9/20261209150834/geode-smash-tycoon_16x9-cover.png?quality=70&metadata=none",
+          "crazygamesUrl": null,
+          "devStats": {
+            "from": "2000-01-01",
+            "until": "2026-12-08",
+            "revenueShare": {
+              "total": 0,
+              "iap": 0,
+              "__typename": "GameRevenue"
+            },
+            "analytics": {
+              "pageviews": 0,
+              "users": 0,
+              "avgTimeOnPage": 0,
+              "rating": 0,
+              "totalVotes": 0,
+              "retentionD1": 0,
+              "retentionD7": 0,
+              "returningPlayers": 0,
+              "avgConversion": 0,
+              "avgLoadingTime": 0,
+              "ctr": 0,
               "playsCrashRate": 0,
               "loadsCrashRate": 0,
               "crashPlayUsers": 0,
@@ -90,6 +133,12 @@
         {
           "slug": "hex-bastion-ycm",
           "id": 199593,
+          "revenueBalance": null,
+          "__typename": "Game"
+        },
+        {
+          "slug": "geode-smash-tycoon",
+          "id": 203288,
           "revenueBalance": null,
           "__typename": "Game"
         }
@@ -108,7 +157,7 @@
           "discoveryStatus": "VISIBLE",
           "playUrl": "https://playgama.ai/play/z2noz4bqm2huus",
           "plays": 10,
-          "launches": 17,
+          "launches": 18,
           "avgPlayTimeSec": 226,
           "earnedUsd": 0.0,
           "likes": 0,
@@ -157,15 +206,15 @@
         {
           "id": "cmxesafek02q4jk0hxc4tfyy4",
           "title": "Geode Smash Tycoon",
-          "publishState": "SANDBOX",
-          "awaitingScreening": true,
+          "publishState": "QUALIFICATION",
+          "awaitingScreening": false,
           "inCatalog": false,
           "catalogAvailable": false,
           "discoveryStatus": "VISIBLE",
           "playUrl": "https://playgama.ai/play/bzqthqzcxe64zr",
-          "plays": 0,
-          "launches": 2,
-          "avgPlayTimeSec": 0,
+          "plays": 3,
+          "launches": 17,
+          "avgPlayTimeSec": 268,
           "earnedUsd": 0.0,
           "likes": 0,
           "dislikes": 0,
@@ -183,7 +232,7 @@
           "publications_count": 1
         }
       ],
-      "total_plays": 10,
+      "total_plays": 13,
       "revenue_usd": 0.0
     },
     "itchio": {
@@ -194,7 +243,7 @@
           "title": "Geode Smash Tycoon",
           "url": "https://janik4321sdfa.itch.io/geode-smash-tycoon",
           "published": true,
-          "views": 49,
+          "views": 66,
           "downloads": 2,
           "purchases": 0,
           "revenue_usd": 0.0
@@ -220,7 +269,7 @@
           "revenue_usd": 0.0
         }
       ],
-      "total_views": 57,
+      "total_views": 74,
       "total_downloads": 2,
       "revenue_usd": 0.0
     },
@@ -262,6 +311,6 @@
       ]
     }
   },
-  "last_run": "2026-12-09T03:52:29.750811+00:00",
+  "last_run": "2026-12-09T17:38:24.479854+00:00",
   "dashboard_message_id": "1579157084400918569"
 }
