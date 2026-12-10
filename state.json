@@ -1,6 +1,6 @@
 {
   "last_snapshot": {
-    "ts": "2026-12-09T17:38:24.479854+00:00",
+    "ts": "2026-12-10T07:08:09.707438+00:00",
     "crazygames": {
       "ok": true,
       "submissions": [
@@ -57,23 +57,23 @@
           "crazygamesUrl": null,
           "devStats": {
             "from": "2000-01-01",
-            "until": "2026-12-08",
+            "until": "2026-12-09",
             "revenueShare": {
               "total": 0,
               "iap": 0,
               "__typename": "GameRevenue"
             },
             "analytics": {
-              "pageviews": 13,
-              "users": 13,
-              "avgTimeOnPage": 374.2308,
+              "pageviews": 25,
+              "users": 24,
+              "avgTimeOnPage": 318.52,
               "rating": 10,
               "totalVotes": 3,
               "retentionD1": 0,
               "retentionD7": 0,
-              "returningPlayers": 0,
+              "returningPlayers": 0.04167,
               "avgConversion": 0.5,
-              "avgLoadingTime": 1.1935,
+              "avgLoadingTime": 1.1302963,
               "ctr": 0.0064,
               "playsCrashRate": 0,
               "loadsCrashRate": 0,
@@ -100,24 +100,24 @@
           "crazygamesUrl": null,
           "devStats": {
             "from": "2000-01-01",
-            "until": "2026-12-08",
+            "until": "2026-12-09",
             "revenueShare": {
               "total": 0,
               "iap": 0,
               "__typename": "GameRevenue"
             },
             "analytics": {
-              "pageviews": 0,
-              "users": 0,
-              "avgTimeOnPage": 0,
+              "pageviews": 20,
+              "users": 16,
+              "avgTimeOnPage": 226.5,
               "rating": 0,
               "totalVotes": 0,
               "retentionD1": 0,
               "retentionD7": 0,
               "returningPlayers": 0,
-              "avgConversion": 0,
-              "avgLoadingTime": 0,
-              "ctr": 0,
+              "avgConversion": 0.65,
+              "avgLoadingTime": 2.1653182,
+              "ctr": 0.029,
               "playsCrashRate": 0,
               "loadsCrashRate": 0,
               "crashPlayUsers": 0,
@@ -156,9 +156,9 @@
           "catalogAvailable": false,
           "discoveryStatus": "VISIBLE",
           "playUrl": "https://playgama.ai/play/z2noz4bqm2huus",
-          "plays": 10,
-          "launches": 18,
-          "avgPlayTimeSec": 226,
+          "plays": 12,
+          "launches": 21,
+          "avgPlayTimeSec": 231,
           "earnedUsd": 0.0,
           "likes": 0,
           "dislikes": 0,
@@ -213,26 +213,26 @@
           "discoveryStatus": "VISIBLE",
           "playUrl": "https://playgama.ai/play/bzqthqzcxe64zr",
           "plays": 3,
-          "launches": 17,
+          "launches": 19,
           "avgPlayTimeSec": 268,
           "earnedUsd": 0.0,
           "likes": 0,
           "dislikes": 0,
           "targets": {
-            "plays": 0,
+            "plays": 3,
             "plays_goal": 100,
             "plays_met": false,
-            "avg_sec": null,
+            "avg_sec": 268,
             "avg_goal": 390,
             "avg_met": false,
-            "ads": null,
+            "ads": 0.6667,
             "ads_goal": 0.5,
-            "ads_met": false
+            "ads_met": true
           },
           "publications_count": 1
         }
       ],
-      "total_plays": 13,
+      "total_plays": 15,
       "revenue_usd": 0.0
     },
     "itchio": {
@@ -243,7 +243,7 @@
           "title": "Geode Smash Tycoon",
           "url": "https://janik4321sdfa.itch.io/geode-smash-tycoon",
           "published": true,
-          "views": 66,
+          "views": 81,
           "downloads": 2,
           "purchases": 0,
           "revenue_usd": 0.0
@@ -269,7 +269,7 @@
           "revenue_usd": 0.0
         }
       ],
-      "total_views": 74,
+      "total_views": 89,
       "total_downloads": 2,
       "revenue_usd": 0.0
     },
@@ -311,6 +311,6 @@
       ]
     }
   },
-  "last_run": "2026-12-09T17:38:24.479854+00:00",
+  "last_run": "2026-12-10T07:08:09.707438+00:00",
   "dashboard_message_id": "1579157084400918569"
 }
