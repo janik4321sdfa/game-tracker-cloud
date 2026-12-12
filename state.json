@@ -1,6 +1,6 @@
 {
   "last_snapshot": {
-    "ts": "2026-12-11T15:03:32.812341+00:00",
+    "ts": "2026-12-12T07:43:19.901134+00:00",
     "crazygames": {
       "ok": true,
       "submissions": [
@@ -57,24 +57,24 @@
           "crazygamesUrl": null,
           "devStats": {
             "from": "2000-01-01",
-            "until": "2026-12-10",
+            "until": "2026-12-11",
             "revenueShare": {
               "total": 0,
               "iap": 0,
               "__typename": "GameRevenue"
             },
             "analytics": {
-              "pageviews": 31,
-              "users": 30,
-              "avgTimeOnPage": 294.2903,
+              "pageviews": 42,
+              "users": 39,
+              "avgTimeOnPage": 312.1905,
               "rating": 10,
               "totalVotes": 3,
               "retentionD1": 0,
               "retentionD7": 0,
-              "returningPlayers": 0.03333,
-              "avgConversion": 0.4091,
-              "avgLoadingTime": 1.1638485,
-              "ctr": 0.0056,
+              "returningPlayers": 0.02564,
+              "avgConversion": 0.4528,
+              "avgLoadingTime": 1.3552558,
+              "ctr": 0.0058,
               "playsCrashRate": 0,
               "loadsCrashRate": 0,
               "crashPlayUsers": 0,
@@ -100,28 +100,28 @@
           "crazygamesUrl": null,
           "devStats": {
             "from": "2000-01-01",
-            "until": "2026-12-10",
+            "until": "2026-12-11",
             "revenueShare": {
               "total": 0,
               "iap": 0,
               "__typename": "GameRevenue"
             },
             "analytics": {
-              "pageviews": 95,
-              "users": 79,
-              "avgTimeOnPage": 413.6737,
-              "rating": 7.5,
-              "totalVotes": 4,
-              "retentionD1": 0,
+              "pageviews": 162,
+              "users": 141,
+              "avgTimeOnPage": 407.9074,
+              "rating": 8,
+              "totalVotes": 5,
+              "retentionD1": 0.0375,
               "retentionD7": 0,
-              "returningPlayers": 0,
-              "avgConversion": 0.5299,
-              "avgLoadingTime": 1.7668119,
-              "ctr": 0.0273,
+              "returningPlayers": 0.01418,
+              "avgConversion": 0.5561,
+              "avgLoadingTime": 1.6144012,
+              "ctr": 0.027,
               "playsCrashRate": 0,
-              "loadsCrashRate": 0.00962,
+              "loadsCrashRate": 0.01117,
               "crashPlayUsers": 0,
-              "crashLoadUsers": 0.0119,
+              "crashLoadUsers": 0.01333,
               "__typename": "DeveloperAnalytics"
             },
             "__typename": "GameDevStats"
@@ -212,27 +212,27 @@
           "catalogAvailable": false,
           "discoveryStatus": "VISIBLE",
           "playUrl": "https://playgama.ai/play/bzqthqzcxe64zr",
-          "plays": 6,
-          "launches": 51,
-          "avgPlayTimeSec": 182,
+          "plays": 7,
+          "launches": 55,
+          "avgPlayTimeSec": 166,
           "earnedUsd": 0.0,
           "likes": 0,
           "dislikes": 0,
           "targets": {
-            "plays": 5,
+            "plays": 6,
             "plays_goal": 100,
             "plays_met": false,
-            "avg_sec": 201,
+            "avg_sec": 182,
             "avg_goal": 390,
             "avg_met": false,
-            "ads": 0.4,
+            "ads": 0.3333,
             "ads_goal": 0.5,
             "ads_met": false
           },
           "publications_count": 1
         }
       ],
-      "total_plays": 18,
+      "total_plays": 19,
       "revenue_usd": 0.0
     },
     "itchio": {
@@ -243,7 +243,7 @@
           "title": "Geode Smash Tycoon",
           "url": "https://janik4321sdfa.itch.io/geode-smash-tycoon",
           "published": true,
-          "views": 96,
+          "views": 100,
           "downloads": 2,
           "purchases": 0,
           "revenue_usd": 0.0
@@ -253,7 +253,7 @@
           "title": "Hex Bastion",
           "url": "https://janik4321sdfa.itch.io/hex-bastion",
           "published": true,
-          "views": 5,
+          "views": 6,
           "downloads": 0,
           "purchases": 0,
           "revenue_usd": 0.0
@@ -269,7 +269,7 @@
           "revenue_usd": 0.0
         }
       ],
-      "total_views": 104,
+      "total_views": 109,
       "total_downloads": 2,
       "revenue_usd": 0.0
     },
@@ -311,6 +311,6 @@
       ]
     }
   },
-  "last_run": "2026-12-11T15:03:32.812341+00:00",
+  "last_run": "2026-12-12T07:43:19.901134+00:00",
   "dashboard_message_id": "1579157084400918569"
 }
