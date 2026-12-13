@@ -1,6 +1,6 @@
 {
   "last_snapshot": {
-    "ts": "2026-12-12T23:24:13.927690+00:00",
+    "ts": "2026-12-13T10:09:45.710029+00:00",
     "crazygames": {
       "ok": true,
       "submissions": [
@@ -57,24 +57,24 @@
           "crazygamesUrl": null,
           "devStats": {
             "from": "2000-01-01",
-            "until": "2026-12-11",
+            "until": "2026-12-12",
             "revenueShare": {
               "total": 0,
               "iap": 0,
               "__typename": "GameRevenue"
             },
             "analytics": {
-              "pageviews": 42,
-              "users": 39,
-              "avgTimeOnPage": 312.1905,
+              "pageviews": 55,
+              "users": 51,
+              "avgTimeOnPage": 282.9636,
               "rating": 10,
               "totalVotes": 3,
               "retentionD1": 0,
               "retentionD7": 0,
-              "returningPlayers": 0.02564,
-              "avgConversion": 0.4528,
-              "avgLoadingTime": 1.3552558,
-              "ctr": 0.0058,
+              "returningPlayers": 0.01961,
+              "avgConversion": 0.4412,
+              "avgLoadingTime": 1.430069,
+              "ctr": 0.0064,
               "playsCrashRate": 0,
               "loadsCrashRate": 0,
               "crashPlayUsers": 0,
@@ -100,28 +100,28 @@
           "crazygamesUrl": null,
           "devStats": {
             "from": "2000-01-01",
-            "until": "2026-12-11",
+            "until": "2026-12-12",
             "revenueShare": {
               "total": 0,
               "iap": 0,
               "__typename": "GameRevenue"
             },
             "analytics": {
-              "pageviews": 162,
-              "users": 141,
-              "avgTimeOnPage": 407.9074,
-              "rating": 8,
-              "totalVotes": 5,
-              "retentionD1": 0.0375,
+              "pageviews": 217,
+              "users": 187,
+              "avgTimeOnPage": 556.8802,
+              "rating": 8.6,
+              "totalVotes": 7,
+              "retentionD1": 0.0288,
               "retentionD7": 0,
-              "returningPlayers": 0.01418,
-              "avgConversion": 0.5561,
-              "avgLoadingTime": 1.6144012,
-              "ctr": 0.027,
-              "playsCrashRate": 0,
-              "loadsCrashRate": 0.01117,
-              "crashPlayUsers": 0,
-              "crashLoadUsers": 0.01333,
+              "returningPlayers": 0.01604,
+              "avgConversion": 0.5374,
+              "avgLoadingTime": 1.7367632000000002,
+              "ctr": 0.0257,
+              "playsCrashRate": 0.00426,
+              "loadsCrashRate": 0.00851,
+              "crashPlayUsers": 0.00535,
+              "crashLoadUsers": 0.0101,
               "__typename": "DeveloperAnalytics"
             },
             "__typename": "GameDevStats"
@@ -219,13 +219,13 @@
           "likes": 0,
           "dislikes": 0,
           "targets": {
-            "plays": 6,
+            "plays": 7,
             "plays_goal": 100,
             "plays_met": false,
-            "avg_sec": 182,
+            "avg_sec": 166,
             "avg_goal": 390,
             "avg_met": false,
-            "ads": 0.3333,
+            "ads": 0.2857,
             "ads_goal": 0.5,
             "ads_met": false
           },
@@ -243,7 +243,7 @@
           "title": "Geode Smash Tycoon",
           "url": "https://janik4321sdfa.itch.io/geode-smash-tycoon",
           "published": true,
-          "views": 104,
+          "views": 106,
           "downloads": 2,
           "purchases": 0,
           "revenue_usd": 0.0
@@ -269,7 +269,7 @@
           "revenue_usd": 0.0
         }
       ],
-      "total_views": 113,
+      "total_views": 115,
       "total_downloads": 2,
       "revenue_usd": 0.0
     },
@@ -311,6 +311,6 @@
       ]
     }
   },
-  "last_run": "2026-12-12T23:24:13.927690+00:00",
+  "last_run": "2026-12-13T10:09:45.710029+00:00",
   "dashboard_message_id": "1579157084400918569"
 }
