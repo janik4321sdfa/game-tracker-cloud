@@ -1,6 +1,6 @@
 {
   "last_snapshot": {
-    "ts": "2026-12-14T16:51:37.517012+00:00",
+    "ts": "2026-12-15T13:09:52.911701+00:00",
     "crazygames": {
       "ok": true,
       "submissions": [
@@ -57,24 +57,24 @@
           "crazygamesUrl": null,
           "devStats": {
             "from": "2000-01-01",
-            "until": "2026-12-13",
+            "until": "2026-12-14",
             "revenueShare": {
               "total": 0,
               "iap": 0,
               "__typename": "GameRevenue"
             },
             "analytics": {
-              "pageviews": 60,
-              "users": 56,
-              "avgTimeOnPage": 271.7,
+              "pageviews": 64,
+              "users": 60,
+              "avgTimeOnPage": 274.1406,
               "rating": 10,
-              "totalVotes": 3,
-              "retentionD1": 0,
+              "totalVotes": 5,
+              "retentionD1": 0.0185,
               "retentionD7": 0,
-              "returningPlayers": 0.03571,
-              "avgConversion": 0.4342,
-              "avgLoadingTime": 1.4515522,
-              "ctr": 0.0064,
+              "returningPlayers": 0.05,
+              "avgConversion": 0.4268,
+              "avgLoadingTime": 1.4396338,
+              "ctr": 0.0061,
               "playsCrashRate": 0,
               "loadsCrashRate": 0,
               "crashPlayUsers": 0,
@@ -100,28 +100,28 @@
           "crazygamesUrl": null,
           "devStats": {
             "from": "2000-01-01",
-            "until": "2026-12-13",
+            "until": "2026-12-14",
             "revenueShare": {
               "total": 0,
               "iap": 0,
               "__typename": "GameRevenue"
             },
             "analytics": {
-              "pageviews": 267,
-              "users": 233,
-              "avgTimeOnPage": 506.0599,
-              "rating": 8.6,
-              "totalVotes": 7,
-              "retentionD1": 0.038,
+              "pageviews": 324,
+              "users": 280,
+              "avgTimeOnPage": 512.1821,
+              "rating": 8.8,
+              "totalVotes": 8,
+              "retentionD1": 0.0308,
               "retentionD7": 0,
-              "returningPlayers": 0.02575,
-              "avgConversion": 0.5389,
-              "avgLoadingTime": 1.7214500000000001,
-              "ctr": 0.0252,
-              "playsCrashRate": 0.00347,
-              "loadsCrashRate": 0.00694,
-              "crashPlayUsers": 0.00429,
-              "crashLoadUsers": 0.00803,
+              "returningPlayers": 0.03571,
+              "avgConversion": 0.5283,
+              "avgLoadingTime": 1.8026119,
+              "ctr": 0.0251,
+              "playsCrashRate": 0.00578,
+              "loadsCrashRate": 0.00578,
+              "crashPlayUsers": 0.00714,
+              "crashLoadUsers": 0.00669,
               "__typename": "DeveloperAnalytics"
             },
             "__typename": "GameDevStats"
@@ -236,8 +236,42 @@
       "revenue_usd": 0.0
     },
     "itchio": {
-      "ok": false,
-      "error": "itch.io HTTP 429"
+      "ok": true,
+      "games": [
+        {
+          "id": 5552407,
+          "title": "Geode Smash Tycoon",
+          "url": "https://janik4321sdfa.itch.io/geode-smash-tycoon",
+          "published": true,
+          "views": 112,
+          "downloads": 2,
+          "purchases": 0,
+          "revenue_usd": 0.0
+        },
+        {
+          "id": 5534063,
+          "title": "Hex Bastion",
+          "url": "https://janik4321sdfa.itch.io/hex-bastion",
+          "published": true,
+          "views": 6,
+          "downloads": 0,
+          "purchases": 0,
+          "revenue_usd": 0.0
+        },
+        {
+          "id": 5536050,
+          "title": "Vaultborne: Idle Loot RPG",
+          "url": "https://janik4321sdfa.itch.io/vaultborne",
+          "published": true,
+          "views": 3,
+          "downloads": 0,
+          "purchases": 0,
+          "revenue_usd": 0.0
+        }
+      ],
+      "total_views": 121,
+      "total_downloads": 2,
+      "revenue_usd": 0.0
     },
     "poki": {
       "ok": true,
@@ -277,6 +311,6 @@
       ]
     }
   },
-  "last_run": "2026-12-14T16:51:37.517012+00:00",
+  "last_run": "2026-12-15T13:09:52.911701+00:00",
   "dashboard_message_id": "1579157084400918569"
 }
