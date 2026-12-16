@@ -1,6 +1,6 @@
 {
   "last_snapshot": {
-    "ts": "2026-12-16T17:36:42.444912+00:00",
+    "ts": "2026-12-16T23:35:39.590778+00:00",
     "crazygames": {
       "ok": true,
       "submissions": [
@@ -236,8 +236,42 @@
       "revenue_usd": 0.0
     },
     "itchio": {
-      "ok": false,
-      "error": "itch.io HTTP 429"
+      "ok": true,
+      "games": [
+        {
+          "id": 5552407,
+          "title": "Geode Smash Tycoon",
+          "url": "https://janik4321sdfa.itch.io/geode-smash-tycoon",
+          "published": true,
+          "views": 113,
+          "downloads": 2,
+          "purchases": 0,
+          "revenue_usd": 0.0
+        },
+        {
+          "id": 5534063,
+          "title": "Hex Bastion",
+          "url": "https://janik4321sdfa.itch.io/hex-bastion",
+          "published": true,
+          "views": 7,
+          "downloads": 0,
+          "purchases": 0,
+          "revenue_usd": 0.0
+        },
+        {
+          "id": 5536050,
+          "title": "Vaultborne: Idle Loot RPG",
+          "url": "https://janik4321sdfa.itch.io/vaultborne",
+          "published": true,
+          "views": 3,
+          "downloads": 0,
+          "purchases": 0,
+          "revenue_usd": 0.0
+        }
+      ],
+      "total_views": 123,
+      "total_downloads": 2,
+      "revenue_usd": 0.0
     },
     "poki": {
       "ok": true,
@@ -277,6 +311,6 @@
       ]
     }
   },
-  "last_run": "2026-12-16T17:36:42.444912+00:00",
+  "last_run": "2026-12-16T23:35:39.590778+00:00",
   "dashboard_message_id": "1579157084400918569"
 }
