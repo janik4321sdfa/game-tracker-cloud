@@ -1,6 +1,6 @@
 {
   "last_snapshot": {
-    "ts": "2026-12-18T21:19:06.850987+00:00",
+    "ts": "2026-12-19T00:48:31.632377+00:00",
     "crazygames": {
       "ok": true,
       "submissions": [
@@ -57,7 +57,7 @@
           "crazygamesUrl": null,
           "devStats": {
             "from": "2000-01-01",
-            "until": "2026-12-17",
+            "until": "2026-12-18",
             "revenueShare": {
               "total": 0,
               "iap": 0,
@@ -100,7 +100,7 @@
           "crazygamesUrl": null,
           "devStats": {
             "from": "2000-01-01",
-            "until": "2026-12-17",
+            "until": "2026-12-18",
             "revenueShare": {
               "total": 0,
               "iap": 0,
@@ -110,8 +110,8 @@
               "pageviews": 507,
               "users": 439,
               "avgTimeOnPage": 463.7456,
-              "rating": 8.7,
-              "totalVotes": 15,
+              "rating": 8.3,
+              "totalVotes": 18,
               "retentionD1": 0.0272,
               "retentionD7": 0,
               "returningPlayers": 0.03645,
@@ -311,6 +311,6 @@
       ]
     }
   },
-  "last_run": "2026-12-18T21:19:06.850987+00:00",
+  "last_run": "2026-12-19T00:48:31.632377+00:00",
   "dashboard_message_id": "1579157084400918569"
 }
