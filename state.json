@@ -1,6 +1,6 @@
 {
   "last_snapshot": {
-    "ts": "2026-12-19T05:55:14.519251+00:00",
+    "ts": "2026-12-19T11:29:19.819406+00:00",
     "crazygames": {
       "ok": true,
       "submissions": [
@@ -30,15 +30,15 @@
           "id": "c750e6ad-80f2-49b3-b71f-5e4fa95a37f4",
           "name": "Geode Smash Tycoon",
           "slug": "geode-smash-tycoon",
-          "gameStatus": "BASIC_LAUNCH",
-          "status": "BASIC_LAUNCH",
+          "gameStatus": "SUBMISSION",
+          "status": "REJECTED",
           "isFullLaunch": false,
           "hasActiveFeedback": false,
           "buildStatus": "ACTIVE",
           "gameId": 203288
         }
       ],
-      "live_games_count": 2,
+      "live_games_count": 1,
       "total_plays": 0,
       "revenue_usd": 0.0,
       "raw_stats_sample": [
@@ -84,61 +84,12 @@
             "__typename": "GameDevStats"
           },
           "__typename": "Game"
-        },
-        {
-          "id": 203288,
-          "slug": "geode-smash-tycoon",
-          "name": [
-            {
-              "locale": "en_US",
-              "text": "Geode Smash Tycoon",
-              "__typename": "TranslatedEntry"
-            }
-          ],
-          "status": "BASIC_LAUNCH",
-          "coverUrl": "https://imgs.crazygames.com/geode-smash-tycoon_16x9/20261209150834/geode-smash-tycoon_16x9-cover.png?quality=70&metadata=none",
-          "crazygamesUrl": null,
-          "devStats": {
-            "from": "2000-01-01",
-            "until": "2026-12-18",
-            "revenueShare": {
-              "total": 0,
-              "iap": 0,
-              "__typename": "GameRevenue"
-            },
-            "analytics": {
-              "pageviews": 554,
-              "users": 481,
-              "avgTimeOnPage": 462.8592,
-              "rating": 8.3,
-              "totalVotes": 18,
-              "retentionD1": 0.0236,
-              "retentionD7": 0,
-              "returningPlayers": 0.0395,
-              "avgConversion": 0.5149,
-              "avgLoadingTime": 1.7003933,
-              "ctr": 0.0246,
-              "playsCrashRate": 0.00344,
-              "loadsCrashRate": 0.00344,
-              "crashPlayUsers": 0.00416,
-              "crashLoadUsers": 0.0039,
-              "__typename": "DeveloperAnalytics"
-            },
-            "__typename": "GameDevStats"
-          },
-          "__typename": "Game"
         }
       ],
       "raw_rev_sample": [
         {
           "slug": "hex-bastion-ycm",
           "id": 199593,
-          "revenueBalance": null,
-          "__typename": "Game"
-        },
-        {
-          "slug": "geode-smash-tycoon",
-          "id": 203288,
           "revenueBalance": null,
           "__typename": "Game"
         }
@@ -311,6 +262,6 @@
       ]
     }
   },
-  "last_run": "2026-12-19T05:55:14.519251+00:00",
+  "last_run": "2026-12-19T11:29:19.819406+00:00",
   "dashboard_message_id": "1579157084400918569"
 }
