@@ -1,6 +1,6 @@
 {
   "last_snapshot": {
-    "ts": "2026-12-19T00:48:31.632377+00:00",
+    "ts": "2026-12-19T05:55:14.519251+00:00",
     "crazygames": {
       "ok": true,
       "submissions": [
@@ -64,17 +64,17 @@
               "__typename": "GameRevenue"
             },
             "analytics": {
-              "pageviews": 77,
-              "users": 72,
-              "avgTimeOnPage": 293.4805,
+              "pageviews": 89,
+              "users": 81,
+              "avgTimeOnPage": 308.1798,
               "rating": 10,
               "totalVotes": 5,
-              "retentionD1": 0.0159,
+              "retentionD1": 0.0145,
               "retentionD7": 0,
-              "returningPlayers": 0.04167,
-              "avgConversion": 0.4466,
-              "avgLoadingTime": 1.6756897,
-              "ctr": 0.0054,
+              "returningPlayers": 0.03704,
+              "avgConversion": 0.4492,
+              "avgLoadingTime": 1.7972329999999999,
+              "ctr": 0.0057,
               "playsCrashRate": 0,
               "loadsCrashRate": 0,
               "crashPlayUsers": 0,
@@ -107,21 +107,21 @@
               "__typename": "GameRevenue"
             },
             "analytics": {
-              "pageviews": 507,
-              "users": 439,
-              "avgTimeOnPage": 463.7456,
+              "pageviews": 554,
+              "users": 481,
+              "avgTimeOnPage": 462.8592,
               "rating": 8.3,
               "totalVotes": 18,
-              "retentionD1": 0.0272,
+              "retentionD1": 0.0236,
               "retentionD7": 0,
-              "returningPlayers": 0.03645,
-              "avgConversion": 0.521,
-              "avgLoadingTime": 1.590423,
-              "ctr": 0.0248,
-              "playsCrashRate": 0.00379,
-              "loadsCrashRate": 0.00379,
-              "crashPlayUsers": 0.00456,
-              "crashLoadUsers": 0.0043,
+              "returningPlayers": 0.0395,
+              "avgConversion": 0.5149,
+              "avgLoadingTime": 1.7003933,
+              "ctr": 0.0246,
+              "playsCrashRate": 0.00344,
+              "loadsCrashRate": 0.00344,
+              "crashPlayUsers": 0.00416,
+              "crashLoadUsers": 0.0039,
               "__typename": "DeveloperAnalytics"
             },
             "__typename": "GameDevStats"
@@ -311,6 +311,6 @@
       ]
     }
   },
-  "last_run": "2026-12-19T00:48:31.632377+00:00",
+  "last_run": "2026-12-19T05:55:14.519251+00:00",
   "dashboard_message_id": "1579157084400918569"
 }
