@@ -1,9 +1,43 @@
 {
   "last_snapshot": {
-    "ts": "2026-12-22T22:43:58.505766+00:00",
+    "ts": "2026-12-23T02:57:25.231884+00:00",
     "crazygames": {
       "ok": true,
-      "submissions": [],
+      "submissions": [
+        {
+          "id": "6a29f625-70c2-437d-8ef8-4e8d6a70cb2d",
+          "name": "Hex Bastion",
+          "slug": "hex-bastion-ycm",
+          "gameStatus": "BASIC_LAUNCH",
+          "status": "BASIC_LAUNCH",
+          "isFullLaunch": false,
+          "hasActiveFeedback": false,
+          "buildStatus": "ACTIVE",
+          "gameId": 199593
+        },
+        {
+          "id": "b9ed563c-b4ea-4e18-946d-050ad8d64aec",
+          "name": "Vaultborne",
+          "slug": "vaultborne",
+          "gameStatus": "SUBMISSION",
+          "status": "REJECTED",
+          "isFullLaunch": false,
+          "hasActiveFeedback": false,
+          "buildStatus": "SUBMITTED",
+          "gameId": 201708
+        },
+        {
+          "id": "c750e6ad-80f2-49b3-b71f-5e4fa95a37f4",
+          "name": "Geode Smash Tycoon",
+          "slug": "geode-smash-tycoon",
+          "gameStatus": "SUBMISSION",
+          "status": "REJECTED",
+          "isFullLaunch": false,
+          "hasActiveFeedback": false,
+          "buildStatus": "ACTIVE",
+          "gameId": 203288
+        }
+      ],
       "live_games_count": 1,
       "total_plays": 0,
       "revenue_usd": 0.0,
@@ -23,7 +57,7 @@
           "crazygamesUrl": null,
           "devStats": {
             "from": "2000-01-01",
-            "until": "2026-12-21",
+            "until": "2026-12-22",
             "revenueShare": {
               "total": 0,
               "iap": 0,
@@ -160,7 +194,7 @@
           "title": "Geode Smash Tycoon",
           "url": "https://janik4321sdfa.itch.io/geode-smash-tycoon",
           "published": true,
-          "views": 114,
+          "views": 115,
           "downloads": 2,
           "purchases": 0,
           "revenue_usd": 0.0
@@ -186,7 +220,7 @@
           "revenue_usd": 0.0
         }
       ],
-      "total_views": 124,
+      "total_views": 125,
       "total_downloads": 2,
       "revenue_usd": 0.0
     },
@@ -228,6 +262,6 @@
       ]
     }
   },
-  "last_run": "2026-12-22T22:43:58.505766+00:00",
+  "last_run": "2026-12-23T02:57:25.231884+00:00",
   "dashboard_message_id": "1579157084400918569"
 }
