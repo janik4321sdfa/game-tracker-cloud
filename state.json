@@ -1,6 +1,6 @@
 {
   "last_snapshot": {
-    "ts": "2026-12-24T02:14:34.459094+00:00",
+    "ts": "2026-12-24T08:57:11.573161+00:00",
     "crazygames": {
       "ok": true,
       "submissions": [
@@ -64,17 +64,17 @@
               "__typename": "GameRevenue"
             },
             "analytics": {
-              "pageviews": 118,
-              "users": 109,
-              "avgTimeOnPage": 390.9831,
+              "pageviews": 130,
+              "users": 119,
+              "avgTimeOnPage": 376.9692,
               "rating": 10,
               "totalVotes": 5,
-              "retentionD1": 0.0202,
+              "retentionD1": 0.019,
               "retentionD7": 0,
-              "returningPlayers": 0.0367,
-              "avgConversion": 0.4713,
-              "avgLoadingTime": 1.6752336,
-              "ctr": 0.0059,
+              "returningPlayers": 0.03361,
+              "avgConversion": 0.4659,
+              "avgLoadingTime": 1.7132349,
+              "ctr": 0.0063,
               "playsCrashRate": 0,
               "loadsCrashRate": 0,
               "crashPlayUsers": 0,
@@ -262,6 +262,6 @@
       ]
     }
   },
-  "last_run": "2026-12-24T02:14:34.459094+00:00",
+  "last_run": "2026-12-24T08:57:11.573161+00:00",
   "dashboard_message_id": "1579157084400918569"
 }
