@@ -1,6 +1,6 @@
 {
   "last_snapshot": {
-    "ts": "2026-12-28T12:06:19.138058+00:00",
+    "ts": "2026-12-28T22:26:32.851517+00:00",
     "crazygames": {
       "ok": true,
       "submissions": [
@@ -194,7 +194,7 @@
           "title": "Geode Smash Tycoon",
           "url": "https://janik4321sdfa.itch.io/geode-smash-tycoon",
           "published": true,
-          "views": 116,
+          "views": 117,
           "downloads": 2,
           "purchases": 0,
           "revenue_usd": 0.0
@@ -220,7 +220,7 @@
           "revenue_usd": 0.0
         }
       ],
-      "total_views": 126,
+      "total_views": 127,
       "total_downloads": 2,
       "revenue_usd": 0.0
     },
@@ -262,6 +262,6 @@
       ]
     }
   },
-  "last_run": "2026-12-28T12:06:19.138058+00:00",
+  "last_run": "2026-12-28T22:26:32.851517+00:00",
   "dashboard_message_id": "1579157084400918569"
 }
